@@ -1,0 +1,10 @@
+.venv/
+.env
+__pycache__/
+*.bak
+*.log
+node_modules/
+package/
+npm.tgz
+.test*
+*.pyc
